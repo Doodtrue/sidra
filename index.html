@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سدرة | أعشاب وعطارة</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form id="login" hidden><img src="logo.png" alt="سدرة">
+<input name="email" type="email" placeholder="الإيميل" required>
+<input name="password" type="password" placeholder="كلمة السر" required>
+<button>دخول</button></form>
+<div id="app" hidden>
+<header class="hdr">
+  <div class="hdr-top">
+    <div class="brand"><img src="logo.png" alt="سدرة"><div class="bt"><b>سدرة</b><span>أعشاب وعطارة</span></div></div>
+    <div class="hdr-side"><span class="pill" id="today"></span></div>
+  </div>
+  <nav id="nav" class="tabs"></nav>
+</header>
+<main id="main" class="wrap"></main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body></html>
